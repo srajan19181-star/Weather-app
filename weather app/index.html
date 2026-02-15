@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="main-container">
+        <div class="searchBox">
+            <input type="text" id="search" placeholder="Search City...">
+            <button class="searchBtn">
+                <span class="material-symbols-outlined">
+                    search
+                </span>
+            </button>
+        </div>
+
+        <div class="weather-body">
+            <div class="location-date">
+                <div class="city">
+                    <span class="material-symbols-outlined">
+                        location_on
+                    </span>
+                    <h3>Singapore</h3>
+                </div>
+                <p>Thursday, 08 August</p>
+            </div>
+
+            <div class="temp-section">
+                <div class="temp-display">
+                    <img src="image.png" alt="weather icon" class="weather-icon">
+                    <h1>30&deg;C</h1>
+                    <h2>Clouds</h2>
+                </div>
+            </div>
+
+            <div class="specifications">
+                <div class="specification">
+                    <div class="icon-box">
+                        <span class="material-symbols-outlined">
+                            water_drop
+                        </span>
+                    </div>
+                    <div class="spec-info">
+                        <p>Humidity</p>
+                        <h4>78%</h4>
+                    </div>
+                </div>
+                <div class="specification">
+                    <div class="icon-box">
+                        <span class="material-symbols-outlined">
+                            air
+                        </span>
+                    </div>
+                    <div class="spec-info">
+                        <p>Wind Speed</p>
+                        <h4>10 km/h</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="forecast-container">
+                <h4>5-Day Forecast</h4>
+                <div class="forecast-scroll">
+                    <div class="card">
+                        <p class="day">Fri</p>
+                        <img src="weather.png" alt="">
+                        <p class="temp">28&deg;C</p>
+                    </div>
+                    <div class="card">
+                        <p class="day">Sat</p>
+                        <img src="sun.png" alt="">
+                        <p class="temp">29&deg;C</p>
+                    </div>
+                    <div class="card">
+                        <p class="day">Sun</p>
+                        <img src="image.png" alt="">
+                        <p class="temp">30&deg;C</p>
+                    </div>
+                    <div class="card">
+                        <p class="day">Mon</p>
+                        <img src="sun.png" alt="">
+                        <p class="temp">31&deg;C</p>
+                    </div>
+                    <div class="card">
+                        <p class="day">Tue</p>
+                        <img src="weather.png" alt="">
+                        <p class="temp">28&deg;C</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
